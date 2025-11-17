@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <ProjectView>ProjectFiles</ProjectView>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|AnyCPU'">
+    <StartArguments>svrpcom11,999,0,superdew,superdew,ADMINISTRATOR,tr</StartArguments>
+    <StartAction>Project</StartAction>
+    <StartProgram>C:\ZSNET\z02Payv\z02Payv\obj\Debug\z02Payv.exe</StartProgram>
+  </PropertyGroup>
+</Project>

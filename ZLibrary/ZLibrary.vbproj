@@ -1,0 +1,386 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>
+    </SchemaVersion>
+    <ProjectGuid>{598AD2D3-2BFA-4444-B2BB-A71C72C83D42}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <RootNamespace>ZLibrary</RootNamespace>
+    <AssemblyName>ZLibrary</AssemblyName>
+    <FileAlignment>512</FileAlignment>
+    <MyType>Windows</MyType>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>you\</OutputPath>
+    <DocumentationFile>ZLibrary.xml</DocumentationFile>
+    <NoWarn>41999,42016,42017,42018,42019,42020,42021,42022,42032,42036</NoWarn>
+    <UseVSHostingProcess>true</UseVSHostingProcess>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DocumentationFile>ZLibrary.xml</DocumentationFile>
+    <NoWarn>41999,42016,42017,42018,42019,42020,42021,42022,42032,42036</NoWarn>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionExplicit>On</OptionExplicit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionCompare>Binary</OptionCompare>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionStrict>Off</OptionStrict>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionInfer>On</OptionInfer>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'ReleaseNew|AnyCPU'">
+    <OutputPath>bin\ReleaseNew\</OutputPath>
+    <Optimize>true</Optimize>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>pdbonly</DebugType>
+    <DefineTrace>true</DefineTrace>
+    <NoWarn>41999,42016,42017,42018,42019,42020,42021,42022,42032,42036</NoWarn>
+    <DocumentationFile>ZLibrary.xml</DocumentationFile>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release2|AnyCPU'">
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\Release2\</OutputPath>
+    <DocumentationFile>ZLibrary.xml</DocumentationFile>
+    <Optimize>true</Optimize>
+    <NoWarn>41999,42016,42017,42018,42019,42020,42021,42022,42032,42036</NoWarn>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Aspose.Pdf">
+      <HintPath>..\..\00Library\Aspose.Pdf.dll</HintPath>
+    </Reference>
+    <Reference Include="ConvertEngine">
+      <HintPath>..\..\00Library\ConvertEngine.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=10.5.3700.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\crxDLL\CrystalDecisions.CrystalReports.Engine.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.Enterprise.Framework, Version=10.5.3700.0, Culture=neutral, PublicKeyToken=692fbea5521e1304">
+      <SpecificVersion>False</SpecificVersion>
+      <EmbedInteropTypes>False</EmbedInteropTypes>
+      <HintPath>C:\WINDOWS\assembly\GAC\CrystalDecisions.Enterprise.Framework\10.5.3700.0__692fbea5521e1304\CrystalDecisions.Enterprise.Framework.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="CrystalDecisions.Enterprise.InfoStore, Version=10.5.3700.0, Culture=neutral, PublicKeyToken=692fbea5521e1304">
+      <SpecificVersion>False</SpecificVersion>
+      <EmbedInteropTypes>False</EmbedInteropTypes>
+      <HintPath>C:\WINDOWS\assembly\GAC\CrystalDecisions.Enterprise.InfoStore\10.5.3700.0__692fbea5521e1304\CrystalDecisions.Enterprise.InfoStore.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportSource, Version=10.5.3700.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\00Library\CrystalDecisions.ReportSource.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="CrystalDecisions.Shared, Version=10.5.3700.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\00Library\CrystalDecisions.Shared.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="CrystalDecisions.Windows.Forms, Version=10.5.3700.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\00Library\CrystalDecisions.Windows.Forms.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="MBGlassButton, Version=1.0.5024.30664, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\00Library\MBGlassButton.dll</HintPath>
+    </Reference>
+    <Reference Include="mdl02Account">
+      <HintPath>..\..\00Library\mdl02Account.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.VisualBasic.PowerPacks.Vs, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL" />
+    <Reference Include="MySql.Data, Version=6.6.6.0, Culture=neutral, PublicKeyToken=c5687fc88969c44d, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\00Library\MySql.Data.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=6.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\00Library\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="ObjectListView">
+      <HintPath>..\..\ObjectListView\ObjectListView\obj\Debug\ObjectListView.dll</HintPath>
+    </Reference>
+    <Reference Include="PdfiumViewer, Version=2.12.0.0, Culture=neutral, PublicKeyToken=91e4789cfb0609e0, processorArchitecture=MSIL">
+      <HintPath>..\packages\PdfiumViewer.2.12.0.0\lib\net20\PdfiumViewer.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="RestSharp">
+      <HintPath>..\..\00Library\RestSharp.dll</HintPath>
+    </Reference>
+    <Reference Include="ScrollAblePanel, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\00-ISPL\00-AISoftTech\00Library\ScrollAblePanel.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="TransmitSms">
+      <HintPath>..\..\00Library\TransmitSms.dll</HintPath>
+    </Reference>
+    <Reference Include="z02Jrnv, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\z02Jrnv\z02Jrnv\obj\Debug\z02Jrnv.exe</HintPath>
+    </Reference>
+    <Reference Include="Z02Payable, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\Z02Payable\Z02Payable\obj\Debug\Z02Payable.exe</HintPath>
+    </Reference>
+    <Reference Include="z02Payv, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\z02Payv\z02Payv\obj\Debug\z02Payv.exe</HintPath>
+    </Reference>
+    <Reference Include="z02Po, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\00Application\z02Po.exe</HintPath>
+    </Reference>
+    <Reference Include="z02Quote, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\z02Quote\z02Payv\obj\Debug\z02Quote.exe</HintPath>
+    </Reference>
+    <Reference Include="Z02Recv, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\Z02Recv\Z02Recv\obj\Debug\Z02Recv.exe</HintPath>
+    </Reference>
+    <Reference Include="Z02Sales">
+      <HintPath>..\..\Z02Sales\Z02Sales\obj\Debug\Z02Sales.exe</HintPath>
+    </Reference>
+    <Reference Include="z02Setup">
+      <HintPath>..\..\00Application\z02Setup.exe</HintPath>
+    </Reference>
+    <Reference Include="Z02SO">
+      <HintPath>..\..\Z02SO\Z02SO\obj\Debug\Z02SO.exe</HintPath>
+    </Reference>
+    <Reference Include="Z03Contacts, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\Z03Contacts\Z03Contacts\obj\Debug\Z03Contacts.exe</HintPath>
+    </Reference>
+    <Reference Include="Z05BD, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\Z05BD\Z05BD\obj\Debug\Z05BD.exe</HintPath>
+    </Reference>
+    <Reference Include="Z05HP">
+      <HintPath>..\..\Z05HP\Z05HP\obj\Debug\Z05HP.exe</HintPath>
+    </Reference>
+    <Reference Include="Z21Rental">
+      <HintPath>..\..\00Application\Z21Rental.exe</HintPath>
+    </Reference>
+    <Reference Include="Z22Payroll, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\Z22Payroll\Z22Payroll\obj\Debug\Z22Payroll.exe</HintPath>
+    </Reference>
+    <Reference Include="Z33IEats, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\Z33IEatz\Z33IEatz\obj\Debug\Z33IEats.exe</HintPath>
+    </Reference>
+    <Reference Include="ZSelection">
+      <HintPath>..\..\ZSelection\ZSelection\obj\Debug\ZSelection.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Data" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Linq" />
+    <Import Include="System.Xml.Linq" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="z00AcctDocu.vb" />
+    <Compile Include="z00ACCT_DOCUTYPE_BLOCK.vb" />
+    <Compile Include="z00DocuKey.vb" />
+    <Compile Include="z02Tradeline.vb" />
+    <Compile Include="z02IncoTerm.vb" />
+    <Compile Include="z14StockTrans.vb" />
+    <Compile Include="z19Setup.vb" />
+    <Compile Include="z00PDFConverter.vb" />
+    <Compile Include="DataGridViewCheckBoxHeaderCell.vb" />
+    <Compile Include="z21Depreciation.vb" />
+    <Compile Include="z02Prepayment.vb" />
+    <Compile Include="z02Deposit.vb" />
+    <Compile Include="z33IEats.vb" />
+    <Compile Include="z00Ftp.vb" />
+    <Compile Include="RichTextEx.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="z00DbSchema.vb" />
+    <Compile Include="z00GST.vb" />
+    <Compile Include="z02ConMon.vb" />
+    <Compile Include="z05HAG.vb" />
+    <Compile Include="z00RawPrinterHelper.vb" />
+    <Compile Include="z05LU.vb" />
+    <Compile Include="z05FT.vb" />
+    <Compile Include="z18POS.vb" />
+    <Compile Include="z31Course.vb" />
+    <Compile Include="z03ContraMaster.vb" />
+    <Compile Include="z05BD.vb" />
+    <Compile Include="z05MI.vb" />
+    <Compile Include="z05HP.vb" />
+    <Compile Include="z05GD.vb" />
+    <Compile Include="z00KeyPress.vb" />
+    <Compile Include="z07SMSServer.vb" />
+    <Compile Include="z00StoredProcedureFunction.vb" />
+    <Compile Include="z05ZWheels.vb" />
+    <Compile Include="z00Encrypt.vb" />
+    <Compile Include="z00Print.vb" />
+    <Compile Include="z01Certification.vb" />
+    <Compile Include="z02Bank.vb" />
+    <Compile Include="z02COA.vb" />
+    <Compile Include="z02Document.vb" />
+    <Compile Include="z02GLClass.vb" />
+    <Compile Include="z02PaymentType.vb" />
+    <Compile Include="z02Payv.vb" />
+    <Compile Include="z02Period.vb" />
+    <Compile Include="z02Po.vb" />
+    <Compile Include="z02Recv.vb" />
+    <Compile Include="z02Payable.vb" />
+    <Compile Include="mGlobal.vb" />
+    <Compile Include="z00CommandLine.vb" />
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="z00Common.vb" />
+    <Compile Include="z00Connection.vb" />
+    <Compile Include="z00DocControl.vb" />
+    <Compile Include="z00File.vb" />
+    <Compile Include="z00KeyRead.vb" />
+    <Compile Include="z01Setup.vb" />
+    <Compile Include="z02Accounts.vb" />
+    <Compile Include="z02GL.vb" />
+    <Compile Include="z00Regional.vb" />
+    <Compile Include="z02Jrnv.vb" />
+    <Compile Include="z02RefMon.vb" />
+    <Compile Include="z02Sales.vb" />
+    <Compile Include="z02So.vb" />
+    <Compile Include="z03Company.vb" />
+    <Compile Include="z03Contact.vb" />
+    <Compile Include="z03Person.vb" />
+    <Compile Include="z03Staff.vb" />
+    <Compile Include="z05GroupAuthority.vb" />
+    <Compile Include="z05VT.vb" />
+    <Compile Include="z06Prospect.vb" />
+    <Compile Include="z07Maintain.vb" />
+    <Compile Include="z07Parameter.vb" />
+    <Compile Include="z08Law.vb" />
+    <Compile Include="z09Asset.vb" />
+    <Compile Include="z10FileTrack.vb" />
+    <Compile Include="z12Project.vb" />
+    <Compile Include="z12ProjectCostType.vb" />
+    <Compile Include="z12SubCat.vb" />
+    <Compile Include="z12SubTypeLedger.vb" />
+    <Compile Include="z12TrCode.vb" />
+    <Compile Include="z14Stock.vb" />
+    <Compile Include="z14StockDocuments.vb" />
+    <Compile Include="z16Job.vb" />
+    <Compile Include="z17Hr.vb" />
+    <Compile Include="z19POS.vb" />
+    <Compile Include="z19WorkShop.vb" />
+    <Compile Include="z21Hire.vb" />
+    <Compile Include="z22PayRoll.vb" />
+    <Compile Include="z24Service.vb" />
+    <Compile Include="z26Clinic.vb" />
+    <Compile Include="z29Logistic.vb" />
+    <Compile Include="z00Languages.vb" />
+    <Compile Include="z36AppsNotification.vb" />
+    <Compile Include="zSeafile.vb" />
+    <Compile Include="z37DPCredit.vb" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="My Project\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <COMReference Include="Scripting">
+      <Guid>{420B2830-E718-11CF-893D-00A0C9054228}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="packages.config" />
+    <None Include="Resources\printer_32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="x64\pdfium.dll" />
+    <Content Include="x86\pdfium.dll" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
